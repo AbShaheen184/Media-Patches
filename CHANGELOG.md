@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.1.0...v1.2.0) (2026-12-14)
+
+### ✨ New Features
+
+* add MovieBox TV 1.2.4.1214.03 support ([9f2f149](https://github.com/AbShaheen184/Media-Patches/commit/9f2f149c4fa94f16ff188ea3808fb7719733d2c3))
+
 ## [1.1.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.0.0...v1.1.0) (2026-12-14)
 
 ### ✨ New Features

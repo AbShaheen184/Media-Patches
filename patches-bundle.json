@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T18:34:35",
-  "description": "## [1.1.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.0.0...v1.1.0) (2026-12-14)\n\n### ✨ New Features\n\n* add MovieBox 4.0.05 support ([0ee014b](https://github.com/AbShaheen184/Media-Patches/commit/0ee014bc7dd454f5bb7437bfc9bf67f0e5d8dbe4))",
-  "download_url": "https://github.com/AbShaheen184/Media-Patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-14T19:20:02",
+  "description": "## [1.2.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.1.0...v1.2.0) (2026-12-14)\n\n### ✨ New Features\n\n* add MovieBox TV 1.2.4.1214.03 support ([9f2f149](https://github.com/AbShaheen184/Media-Patches/commit/9f2f149c4fa94f16ff188ea3808fb7719733d2c3))",
+  "download_url": "https://github.com/AbShaheen184/Media-Patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
