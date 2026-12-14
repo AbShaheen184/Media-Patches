@@ -31,6 +31,9 @@ private val cinemaHqCompatibilities = listOf(
                 isExperimental = true
             ),
             AppTarget(
+                version = "9.2"
+            ),
+            AppTarget(
                 version = "9.1"
             ),
             AppTarget(
