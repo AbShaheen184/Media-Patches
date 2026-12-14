@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.0.0...v1.1.0) (2026-12-14)
+
+### ✨ New Features
+
+* add MovieBox 4.0.05 support ([0ee014b](https://github.com/AbShaheen184/Media-Patches/commit/0ee014bc7dd454f5bb7437bfc9bf67f0e5d8dbe4))
+
 ## 1.0.0 (2026-12-14)
 
 ### ✨ New Features
