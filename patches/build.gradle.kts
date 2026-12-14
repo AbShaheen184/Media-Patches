@@ -16,10 +16,10 @@ patches {
     about {
         name = "Media Patches"
         description = "Patches for CinemaHQ, MovieBox and MovieBox TV"
-        source = "git@github.com:AbShaheen184/CinemaHQ-Morphe_Patches.git"
+        source = "git@github.com:AbShaheen184/Media-Patches.git"
         author = "AbShaheen184"
         contact = "na"
-        website = "https://github.com/AbShaheen184/CinemaHQ-Morphe_Patches"
+        website = "https://github.com/AbShaheen184/Media-Patches"
         license = "GPLv3"
     }
 }
