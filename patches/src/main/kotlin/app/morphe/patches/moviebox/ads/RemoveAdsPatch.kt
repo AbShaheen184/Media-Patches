@@ -18,6 +18,7 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patches.moviebox.misc.playback.playbackPatch
 import app.morphe.patches.moviebox.shared.MOVIEBOX_4_0_03
 import app.morphe.patches.moviebox.shared.MOVIEBOX_4_0_04
+import app.morphe.patches.moviebox.shared.MOVIEBOX_4_0_05
 import app.morphe.patches.moviebox.shared.forPatchedVersion
 import app.morphe.patches.shared.compat.AppCompatibilities
 import app.morphe.patches.shared.misc.ijiami.editIjiamiPayload
@@ -31,6 +32,7 @@ private class AdNames(val adSettings: String, val adSettingsAdsOff: String, val 
 private val AD_NAMES = mapOf(
     MOVIEBOX_4_0_03 to AdNames(adSettings = "Lqi/f;", adSettingsAdsOff = "c", adSceneTimeout = "t"),
     MOVIEBOX_4_0_04 to AdNames(adSettings = "Lzr/n;", adSettingsAdsOff = "h", adSceneTimeout = "u"),
+    MOVIEBOX_4_0_05 to AdNames(adSettings = "Lzr/o;", adSettingsAdsOff = "l", adSceneTimeout = "u"),
 )
 
 private val MINTEGRAL_LOADERS = listOf(

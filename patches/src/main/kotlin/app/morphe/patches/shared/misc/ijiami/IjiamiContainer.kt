@@ -47,34 +47,39 @@ internal class IjiamiContainer private constructor(
     private val stub: ByteArray,
     private val header: ByteArray,
     private val cipherText: ByteArray,
+    private val directory: DirectoryPayload?,
     tablesOverride: IjiamiSubstitution?,
 ) {
     private val tables: IjiamiSubstitution by lazy { tablesOverride ?: SubstitutionRecovery.recover(cipherText) }
 
-    val opaqueRanges: List<IntRange> = buildList {
+    val opaqueRanges: List<IntRange> = directory?.opaqueRanges ?: buildList {
         add(0 until minOf(OPAQUE_BLOCK_SIZE, cipherText.size))
 
         val lastBlock = (cipherText.size - 1) / OPAQUE_BLOCK_SIZE * OPAQUE_BLOCK_SIZE
         if (lastBlock >= OPAQUE_BLOCK_SIZE) add(lastBlock until cipherText.size)
     }
 
-    fun decrypt() = ByteArray(cipherText.size) { tables.inverse[cipherText[it].toInt() and 0xFF] }
+    fun decrypt() = directory?.decrypt()
+        ?: ByteArray(cipherText.size) { tables.inverse[cipherText[it].toInt() and 0xFF] }
 
-    fun rebuild(payload: ByteArray): ByteArray {
-        if (payload.size != cipherText.size) {
-            throw PatchException(
-                "Payload size changed: expected ${cipherText.size} bytes, got ${payload.size}. " +
-                    "Only edits in place are supported.",
-            )
+    fun rebuild(payload: ByteArray): ByteArray =
+        if (directory != null) {
+            (stub + header + directory.rebuild(payload)).sealDex()
+        } else {
+            if (payload.size != cipherText.size) {
+                throw PatchException(
+                    "Payload size changed: expected ${cipherText.size} bytes, got ${payload.size}. " +
+                        "Only edits in place are supported.",
+                )
+            }
+
+            val encrypted = ByteArray(payload.size) { tables.substitution[payload[it].toInt() and 0xFF] }
+            opaqueRanges.forEach { range ->
+                cipherText.copyInto(encrypted, range.first, range.first, range.last + 1)
+            }
+
+            (stub + header + encrypted).sealDex()
         }
-
-        val encrypted = ByteArray(payload.size) { tables.substitution[payload[it].toInt() and 0xFF] }
-        opaqueRanges.forEach { range ->
-            cipherText.copyInto(encrypted, range.first, range.first, range.last + 1)
-        }
-
-        return (stub + header + encrypted).sealDex()
-    }
 
     companion object {
         fun of(classesDex: ByteArray): IjiamiContainer = of(classesDex, null)
@@ -110,7 +115,13 @@ internal class IjiamiContainer private constructor(
                 )
             }
 
-            return IjiamiContainer(classesDex.copyOfRange(0, stubEnd), header, cipherText, tables)
+            return IjiamiContainer(
+                classesDex.copyOfRange(0, stubEnd),
+                header,
+                cipherText,
+                DirectoryPayload.forContainer(cipherText, header),
+                tables,
+            )
         }
     }
 }
