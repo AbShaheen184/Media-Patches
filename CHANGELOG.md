@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.2.0...v1.3.0) (2026-12-18)
+
+### ✨ New Features
+
+* add Monet 1.1.9 premium unlock patch ([c2962d3](https://github.com/AbShaheen184/Media-Patches/commit/c2962d37c1e3300ccbc452f783e969166ea20449))
+
 ## [1.2.0](https://github.com/AbShaheen184/Media-Patches/compare/v1.1.0...v1.2.0) (2026-12-14)
 
 ### ✨ New Features

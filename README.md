@@ -18,7 +18,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.0](https://github.com/AbShaheen184/Media-Patches/releases/tag/v1.2.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;17 patches total
+> **[v1.3.0](https://github.com/AbShaheen184/Media-Patches/releases/tag/v1.3.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;18 patches total
 <details open>
 <summary>📦 MovieBox TV&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
@@ -81,6 +81,23 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | [Remove ads](#remove-ads) | Removes ads. |  |
 | [Save downloads to phone](#save-downloads-to-phone) | Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them. |  |
 | [Unlock premium](#unlock-premium) | Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers. |  |
+
+</details>
+
+<details open>
+<summary>📦 Monet&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.klevico.monet`
+
+**🎯 Supported versions:**
+
+| 1.1.2 | 1.1.6 | 1.1.9 |
+| :---: | :---: | :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Unlocks all Premium features in Monet. |  |
 
 </details>
 
