@@ -1476,16 +1476,18 @@ internal object AppCompatibilities {
     )
 
     val MONET = Compatibility(
-        name = "Monet Launcher",
+        name = "Monet",
         packageName = "com.klevico.monet",
-        apkFileType = ApkFileType.XAPK,
-        appIconColor = 0x657085,
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x1A237E,
         signatures = setOf(
             "1b3d405d34ab4a1ba98c26ac0efdf7b79371724fa039c8614e162c402f984af1",
+            "4bec386a6baae56f0694d3be54f67e0625b973109e0dbb947df2a5d0254975e0",
         ),
         targets = listOf(
             AppTarget(version = "1.1.2", versionCode = 136, minSdk = 26),
             AppTarget(version = "1.1.6", versionCode = 140, minSdk = 26),
+            AppTarget(version = "1.1.9", versionCode = 143, minSdk = 26),
         ),
     )
 
@@ -3076,4 +3078,5 @@ internal object AppCompatibilities {
         signatures = setOf("1e101132b6b3882107bfe0c58477162afb87ea0c60553a4daabb29720c2377b0"),
         targets = listOf(AppTarget(version = "3.1", versionCode = 623, minSdk = 28)),
     )
+
 }
